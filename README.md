@@ -10,12 +10,19 @@
 软件简介：
 https://www.52so.vip/zdjy/
 
-下载地址一：
-https://pan.baidu.com/s/1FrVm8O-GolpLLFX7AyVdgQ?pwd=javs
-提取码：javs
+------------软件下载-[4选1]------------
 
-下载地址二：
+【百度网盘】
+https://pan.baidu.com/s/1FrVm8O-GolpLLFX7AyVdgQ?pwd=javs
+
+【夸克网盘】
 https://pan.quark.cn/s/392a518ba5c6
+
+【小飞机网盘】
+https://share.feijipan.com/s/zkfiWBTM
+
+【移动云盘】
+https://yun.139.com/shareweb/#/w/i/2yA8Xux08z1rz
 
 软件列表：
 https://52so.vip/zdjy/soft.php
