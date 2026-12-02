@@ -15,8 +15,7 @@ https://pan.baidu.com/s/1FrVm8O-GolpLLFX7AyVdgQ?pwd=javs
 提取码：javs
 
 下载地址二：
-https://1812544985.share.123pan.cn/123pan/Wlx0Vv-sgEGd?pwd=VS0q
-提取码：VS0q
+https://pan.quark.cn/s/392a518ba5c6
 
 软件列表：
 https://52so.vip/zdjy/soft.php
